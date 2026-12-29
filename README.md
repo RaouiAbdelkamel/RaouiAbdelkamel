@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="Abdelkamel Raoui — Cloud Security & DevSecOps" width="100%" />
+  <img src="./assets/profile-banner.svg" alt="Abdelkamel Raoui — Cloud Security, SOC and DevSecOps" width="100%" />
 </p>
 
 <p align="center">
@@ -8,44 +8,42 @@
   <a href="mailto:abdelkamelraoui@outlook.com">Contact</a>
 </p>
 
-### Building secure systems. Learning through practice.
+I'm **Abdelkamel Raoui**, a final-year cybersecurity engineering student at **EMSI Rabat**. I build cloud security labs and write Python tools to investigate alerts. I'm especially interested in how machine learning can help analysts decide which events to investigate first.
 
-I'm **Abdelkamel Raoui**, a final-year cybersecurity engineering student at **EMSI Rabat**, Morocco. My interests sit at the intersection of **cloud security, infrastructure automation and DevSecOps**.
+**Available for a six-month final-year internship (PFE) starting in February or March 2027** in cloud security, security operations or DevSecOps.
 
-My IT/OT cybersecurity internship at **Pfizer** helped me connect technical security findings with operational constraints. Through my personal projects, I explore how to build reproducible infrastructure and verify security controls through practical tests.
+## Featured projects
 
-**Currently seeking a six-month final-year internship (PFE) from January/February 2027 in Cloud Security, DevOps or DevSecOps.**
+### [CloudSOC · AWS threat detection](https://github.com/RaouiAbdelkamel/cloud-threat-detection)
 
-### Selected projects
+How do you trace an AWS action from a log entry to an analyst's decision? In this team project, we tested Wazuh rules against nine synthetic events and built a Python tool that produces local triage reports. The response workflow runs in simulation mode.
 
-| Project | Focus | Explore |
-| :--- | :--- | :--- |
-| **CloudGuard-X** | Personal Zero Trust cloud security prototype: Terraform, private OCI/OKE infrastructure, scoped IAM, Vault/KMS and Kubernetes hardening. NetworkPolicy isolation tested with OCI VCN-native and Calico policy-only. | [Repository](https://github.com/RaouiAbdelkamel/cloudguard-x) · [Architecture](https://github.com/RaouiAbdelkamel/cloudguard-x/blob/main/docs/ARCHITECTURE.md) · [Validation](https://github.com/RaouiAbdelkamel/cloudguard-x/blob/main/docs/SECURITY-VALIDATION-SUMMARY.md) |
-| **DevSecOps Pipeline** | Academic project exploring CI/CD security controls: SAST, DAST, SCA, secret detection, IaC and container scanning. | [Repository](https://github.com/RaouiAbdelkamel/pfa-devsecops-pipeline) |
+[Read the lab report](https://github.com/RaouiAbdelkamel/cloud-threat-detection/blob/main/rapport/Rapport-CloudSOC.pdf) · [Explore the triage code](https://github.com/RaouiAbdelkamel/cloud-threat-detection/blob/main/soar/triage.py)
 
-CloudGuard-X is a **personal engineering prototype**, not a production-ready platform. Its public documentation distinguishes implemented controls, recorded validation results and remaining limitations.
+### [SOC IA · Machine learning for network detection](https://github.com/RaouiAbdelkamel/soc-ia-dashboard)
 
-### My technical toolkit
+This Streamlit dashboard compares four models and lets you inspect precomputed predictions for **127,081 test flows**. The random forest missed four attacks. Open flow **44,696** to examine one of those misses, then explore how the dashboard simulates incident response.
 
-| Area | Technologies and practices |
-| :--- | :--- |
-| **Cloud & infrastructure** | OCI · Terraform · VCN segmentation · IAM · Vault/KMS |
-| **Containers & delivery** | Docker · Kubernetes / OKE · GitHub Actions · CI/CD · Calico NetworkPolicy |
-| **Security checks** | Trivy · Checkov · Gitleaks · Syft / SBOM · SAST / SCA |
-| **Systems & networking** | Linux · Windows · Cisco IOS · FortiGate · IKEv2/IPSec · Wireshark |
-| **Development** | Python · FastAPI · Git |
-| **IT/OT risk** | IEC 62443 · NIST CSF 2.0 · MITRE ATT&CK for ICS |
+[Run the dashboard locally](https://github.com/RaouiAbdelkamel/soc-ia-dashboard#démarrage) · [View the Python code](https://github.com/RaouiAbdelkamel/soc-ia-dashboard/blob/main/dashboard.py)
 
-### Background
+## More security projects
 
-- **Cybersecurity engineering studies**, EMSI Rabat — expected graduation in 2027.
-- **Oracle Cloud Infrastructure DevOps Professional** certification — 2026.
-- **IT/OT cybersecurity internship**, Pfizer — 2026.
-- **Python development and industrial data analysis internship**, OCP Jorf Lasfar — 2024.
-- Languages: French, Arabic and English.
+| Project | What you can explore |
+| --- | --- |
+| [CloudGuard-X](https://github.com/RaouiAbdelkamel/cloudguard-x) | A private Kubernetes prototype on Oracle Cloud. [Validation notes](https://github.com/RaouiAbdelkamel/cloudguard-x/blob/main/docs/SECURITY-VALIDATION-SUMMARY.md) document Calico network isolation tests and remaining gaps. |
+| [Azure Zero Trust & DevSecOps](https://github.com/RaouiAbdelkamel/azure-zero-trust-devsecops) | Locally validated Terraform architecture for Azure, a hardened FastAPI service and software supply chain checks in GitHub Actions. |
+| [FORENSICORP-M57](https://github.com/RaouiAbdelkamel/FORENSICORP-M57) | A team investigation into whether another analyst can reproduce digital evidence findings across four USB drives in a fictional case. |
+| [OT CyberPosture Twin](https://github.com/RaouiAbdelkamel/OT-CyberPosture-Twin-Showcase) | A documentation showcase covering industrial asset mapping, IT/OT risk assessment and remediation options using synthetic data. |
 
-### Let's connect
+## Industry experience
 
-I'm interested in teams where I can contribute, learn from experienced engineers and take on practical cloud and security challenges.
+- **Pfizer · IT/OT Cybersecurity Intern · 2026** — Developed a Python prototype to map industrial assets and compare risk reduction measures. On synthetic data, 58 of 60 planned experiments met the acceptance criteria.
+- **OCP Group · Python and Data Analytics Intern · 2024** — Built a platform to clean industrial measurements and analyze data from the triple superphosphate production process at Jorf Lasfar.
 
-[Portfolio](https://abdelkamel.me) · [LinkedIn](https://www.linkedin.com/in/abdelkamel-raoui-816077279/) · [abdelkamelraoui@outlook.com](mailto:abdelkamelraoui@outlook.com)
+## Tools and background
+
+- **Cloud and infrastructure** — AWS, OCI, Terraform, Docker, Kubernetes, Calico
+- **Security operations and networking** — Wazuh, Grafana, Wireshark, Cisco IOS, FortiGate, IPsec
+- **Development and delivery** — Python, FastAPI, Streamlit, GitHub Actions, Trivy, Gitleaks, Syft
+- **Certification** — Oracle Cloud Infrastructure DevOps Professional, 2026
+- **Languages** — Arabic, French and English
